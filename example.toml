@@ -1,0 +1,16 @@
+# album metadata
+album = "2024 IU HEREH WORLD TOUR CONCERT"
+artist = "IU"
+album_artist = "IU"
+year = 2024
+genre = "K-POP"
+cover = "cover.jpg"
+tracks = [
+    "title01",
+    "<squash>",
+    "<squash>",
+    "title02",
+    "title03",
+    "<squash>",
+    "<drop>",
+]
